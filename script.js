@@ -1,5 +1,13 @@
 const projects = [
     {
+        id: 8,
+        title: "Luís Garcia",
+        tag: "Direito Tributário",
+        image: "assets/luisgarcia.png",
+        url: "https://advluisgarcia.com/tributario/",
+        category: "tributario"
+    },
+    {
         id: 1,
         title: "Teixeira & Associados",
         tag: "Direito Civil & Digital",

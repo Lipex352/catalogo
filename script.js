@@ -1,5 +1,53 @@
 const projects = [
     {
+        id: 9,
+        title: "Ishii Advogados",
+        tag: "Direito de Família",
+        image: "assets/ishii.png",
+        url: "https://adv.ishiiadvogados.com/divorcio/",
+        category: "familia"
+    },
+    {
+        id: 10,
+        title: "Eulálio Oliveira",
+        tag: "Direito Bancário",
+        image: "assets/eulalio.png",
+        url: "https://escritorioeulaliooliveira.com.br/advogado-bancario/",
+        category: ["bancario", "civil"]
+    },
+    {
+        id: 11,
+        title: "Finkler Advocacia",
+        tag: "Direito Trabalhista",
+        image: "assets/finkler.png",
+        url: "https://adv.finkleradvocacia.com/",
+        category: "trabalhista"
+    },
+    {
+        id: 12,
+        title: "FSG Advogados",
+        tag: "Direito à Saúde",
+        image: "assets/fsg.png",
+        url: "https://www.fsgadvogados.com.br/",
+        category: "civil"
+    },
+    {
+        id: 13,
+        title: "Veloso & Ferreira",
+        tag: "Sucessões & Inventário",
+        image: "assets/vfg.png",
+        url: "https://vfgadvogados.com.br/inventario/",
+        category: "familia"
+    },
+    {
+        id: 14,
+        title: "Carvalho Advocacia",
+        tag: "Direito Trabalhista",
+        image: "assets/carvalho.png",
+        url: "https://carvalhoadvocaciaofc.com/",
+        category: "trabalhista"
+    },
+    {
         id: 8,
         title: "Luís Garcia",
         tag: "Direito Tributário",
@@ -69,7 +117,9 @@ function renderProjects(filter = 'all') {
     const grid = document.getElementById('catalogGrid');
     grid.innerHTML = '';
 
-    const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+    const filtered = filter === 'all' 
+        ? projects 
+        : projects.filter(p => p.category === filter || (Array.isArray(p.category) && p.category.includes(filter)));
 
     filtered.forEach(project => {
         const card = document.createElement('div');
